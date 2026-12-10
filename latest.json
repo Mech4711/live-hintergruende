@@ -1,30 +1,30 @@
 {
  "format": 1,
- "erstellt": "2026-12-09T18:23:24Z",
+ "erstellt": "2026-12-10T08:37:32Z",
  "hinweis": "Aktualisierung der Live-Hintergründe Strandtreppe/Campingplatz Hörnum (signiert, siehe projects/strandtreppe-hoernum/windows/aktualisierung.h); ab Programm 1.2.0 gilt nur der signierte Kern, hintergruende oben ist für 1.1.0",
  "hintergruende": {
   "Campingplatz-Hoernum": {
    "exe": {
-    "version": "1.10.1",
-    "groesse": 40823799,
-    "sha256": "c8cf1b9d6e12f58db00a830c0696ebbdab3efd8fa140f0afbb3beb1b05f713ff",
-    "signatur": "plrl3SE3mBoraIUI5X1+8Yv2Ci1SD3evOy0NTDwHFJNvmIgzmR7oe4aLE/j8QCRmNMPnlUIa/EjQJ6x5ky3Y/Q==",
+    "version": "1.11.0",
+    "groesse": 40827196,
+    "sha256": "b555e50591f0d3d54d08f0999966a3720f3ed48497e39c95f533cd9698f07c5a",
+    "signatur": "okAh2CMYB6vTJDByzLFWwSXKyImqeaGL6isfHPNUwJMid8GzVJFp5dN+OElbxU9YGqsZQR2ZrceHu7XGtOsmZQ==",
     "teile": [
      {
-      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Campingplatz-Hoernum-Setup-1.10.1.exe",
-      "groesse": 40823799
+      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Campingplatz-Hoernum-Setup-1.11.0.exe",
+      "groesse": 40827196
      }
     ]
    },
    "szene": {
-    "version": "1.10.1.202612091823",
-    "groesse": 26349400,
-    "sha256": "9c60f12dd5c1972fc1a17ee2efe8ed87ab7c6a43468c45694e5e7dedd23768dd",
-    "signatur": "Fp8Atlo1sOLL2E9aWwaAGNEuQQN2W0PQSAhgfmtHOKC8xiD6CiH5kwIfEIb+umelel3TKg/qGQEc++20S8BfhQ==",
+    "version": "1.11.0.202612100837",
+    "groesse": 26355046,
+    "sha256": "9b7ce4957a2826cac05cd9584fbeda812bcfb8518bc20a1b12a7bf89778e3f35",
+    "signatur": "BFB/ZiQWrQdjv95IDEDoI04B7YilN71Fzfd08k7jkDicpZQG+yPRYSkUf3BwlYk462aKZnpbymYqoYV+p9ZTzA==",
     "teile": [
      {
-      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/campingplatz-szene-1.10.1.202612091823.paket",
-      "groesse": 26349400
+      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/campingplatz-szene-1.11.0.202612100837.paket",
+      "groesse": 26355046
      }
     ],
     "minExe": "1.8.0"
@@ -32,32 +32,32 @@
   },
   "Strandtreppe-Hoernum": {
    "exe": {
-    "version": "1.10.1",
-    "groesse": 17788342,
-    "sha256": "daaa4cbabcf8e58b132a8097d010de966ffb7d3a385529fd1756376c4c47ee87",
-    "signatur": "UaSlKQeJVZsao/ojVO/1e0fuoMati1VTk8Y4+3qcXcGvaACwt4Iv8ljeZO76QatPX/UBj0bsWhk84iOSBEPNzA==",
+    "version": "1.11.0",
+    "groesse": 17789416,
+    "sha256": "388018a569efa2ce596954f1cb70881e03d4062939b44f6e1d51fcc42ff69cd6",
+    "signatur": "lgqI1t7SaE59oY/Bp+xpknExxVjD9Cs02j+z3LIQ06uFTqY9beAlpdY22eNmeZx5gepEp5cnP+f73/tTZeC+wA==",
     "teile": [
      {
-      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Strandtreppe-Hoernum-Setup-1.10.1.exe",
-      "groesse": 17788342
+      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Strandtreppe-Hoernum-Setup-1.11.0.exe",
+      "groesse": 17789416
      }
     ]
    },
    "szene": {
-    "version": "1.10.1.202612091823",
-    "groesse": 3577626,
-    "sha256": "99c5520aa9ce0085df984ea99d83e0f58794a0f19a65925f5d1ba37ccb1badaa",
-    "signatur": "XVuI/UYtYnLp1l+VlTqaSujr+3qOXbfHmA58cfJIi/bmqY6QzumG3GJRvLKrpHx2fqyKQtDuQiXE8pVOTFYg7A==",
+    "version": "1.11.0.202612100837",
+    "groesse": 3578325,
+    "sha256": "ec3b9285581d05f5bcdcbc90c5c748489dd2c5696aacbfffa5810e7cf1aa906e",
+    "signatur": "rOcyfl12XNCTyZt4zvjizfEI7EahE8G3IRkc9rRoYfR5UbZzDs5TjvtT7kxViN5Zb1gkecYf0BOirJ02a/qcfw==",
     "teile": [
      {
-      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/strandtreppe-szene-1.10.1.202612091823.paket",
-      "groesse": 3577626
+      "url": "https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/strandtreppe-szene-1.11.0.202612100837.paket",
+      "groesse": 3578325
      }
     ],
     "minExe": "1.8.0"
    }
   }
  },
- "signiert": "{\"ablauf\":\"2027-12-09T18:23:24Z\",\"hintergruende\":{\"Campingplatz-Hoernum\":{\"exe\":{\"groesse\":40823799,\"sha256\":\"c8cf1b9d6e12f58db00a830c0696ebbdab3efd8fa140f0afbb3beb1b05f713ff\",\"signatur\":\"plrl3SE3mBoraIUI5X1+8Yv2Ci1SD3evOy0NTDwHFJNvmIgzmR7oe4aLE/j8QCRmNMPnlUIa/EjQJ6x5ky3Y/Q==\",\"teile\":[{\"groesse\":40823799,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Campingplatz-Hoernum-Setup-1.10.1.exe\"}],\"version\":\"1.10.1\"},\"szene\":{\"groesse\":26349400,\"minExe\":\"1.8.0\",\"sha256\":\"9c60f12dd5c1972fc1a17ee2efe8ed87ab7c6a43468c45694e5e7dedd23768dd\",\"signatur\":\"Fp8Atlo1sOLL2E9aWwaAGNEuQQN2W0PQSAhgfmtHOKC8xiD6CiH5kwIfEIb+umelel3TKg/qGQEc++20S8BfhQ==\",\"teile\":[{\"groesse\":26349400,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/campingplatz-szene-1.10.1.202612091823.paket\"}],\"version\":\"1.10.1.202612091823\"}},\"Strandtreppe-Hoernum\":{\"exe\":{\"groesse\":17788342,\"sha256\":\"daaa4cbabcf8e58b132a8097d010de966ffb7d3a385529fd1756376c4c47ee87\",\"signatur\":\"UaSlKQeJVZsao/ojVO/1e0fuoMati1VTk8Y4+3qcXcGvaACwt4Iv8ljeZO76QatPX/UBj0bsWhk84iOSBEPNzA==\",\"teile\":[{\"groesse\":17788342,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Strandtreppe-Hoernum-Setup-1.10.1.exe\"}],\"version\":\"1.10.1\"},\"szene\":{\"groesse\":3577626,\"minExe\":\"1.8.0\",\"sha256\":\"99c5520aa9ce0085df984ea99d83e0f58794a0f19a65925f5d1ba37ccb1badaa\",\"signatur\":\"XVuI/UYtYnLp1l+VlTqaSujr+3qOXbfHmA58cfJIi/bmqY6QzumG3GJRvLKrpHx2fqyKQtDuQiXE8pVOTFYg7A==\",\"teile\":[{\"groesse\":3577626,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/strandtreppe-szene-1.10.1.202612091823.paket\"}],\"version\":\"1.10.1.202612091823\"}}},\"sequenz\":1796840604}",
- "signatur": "rdzu6YkCaqeEamNNXZrp+XO+/kTsP/xSZ+G5ig+U6A45c+o2gAJ1tzvC3ZHtVsSm1wPGwsDq4EdLUs8w5qGZbw=="
+ "signiert": "{\"ablauf\":\"2027-12-10T08:37:32Z\",\"hintergruende\":{\"Campingplatz-Hoernum\":{\"exe\":{\"groesse\":40827196,\"sha256\":\"b555e50591f0d3d54d08f0999966a3720f3ed48497e39c95f533cd9698f07c5a\",\"signatur\":\"okAh2CMYB6vTJDByzLFWwSXKyImqeaGL6isfHPNUwJMid8GzVJFp5dN+OElbxU9YGqsZQR2ZrceHu7XGtOsmZQ==\",\"teile\":[{\"groesse\":40827196,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Campingplatz-Hoernum-Setup-1.11.0.exe\"}],\"version\":\"1.11.0\"},\"szene\":{\"groesse\":26355046,\"minExe\":\"1.8.0\",\"sha256\":\"9b7ce4957a2826cac05cd9584fbeda812bcfb8518bc20a1b12a7bf89778e3f35\",\"signatur\":\"BFB/ZiQWrQdjv95IDEDoI04B7YilN71Fzfd08k7jkDicpZQG+yPRYSkUf3BwlYk462aKZnpbymYqoYV+p9ZTzA==\",\"teile\":[{\"groesse\":26355046,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/campingplatz-szene-1.11.0.202612100837.paket\"}],\"version\":\"1.11.0.202612100837\"}},\"Strandtreppe-Hoernum\":{\"exe\":{\"groesse\":17789416,\"sha256\":\"388018a569efa2ce596954f1cb70881e03d4062939b44f6e1d51fcc42ff69cd6\",\"signatur\":\"lgqI1t7SaE59oY/Bp+xpknExxVjD9Cs02j+z3LIQ06uFTqY9beAlpdY22eNmeZx5gepEp5cnP+f73/tTZeC+wA==\",\"teile\":[{\"groesse\":17789416,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/Strandtreppe-Hoernum-Setup-1.11.0.exe\"}],\"version\":\"1.11.0\"},\"szene\":{\"groesse\":3578325,\"minExe\":\"1.8.0\",\"sha256\":\"ec3b9285581d05f5bcdcbc90c5c748489dd2c5696aacbfffa5810e7cf1aa906e\",\"signatur\":\"rOcyfl12XNCTyZt4zvjizfEI7EahE8G3IRkc9rRoYfR5UbZzDs5TjvtT7kxViN5Zb1gkecYf0BOirJ02a/qcfw==\",\"teile\":[{\"groesse\":3578325,\"url\":\"https://raw.githubusercontent.com/Mech4711/live-hintergruende/pakete/strandtreppe-szene-1.11.0.202612100837.paket\"}],\"version\":\"1.11.0.202612100837\"}}},\"sequenz\":1796891852}",
+ "signatur": "NMQW15OHKDVX9ZYzDOpt7BoF/RpoXG3eDcjV4aZ6+Q7+2kYsXNlq12td1udXl6PLX0g28YAiYOwo7uln2WKq5g=="
 }
